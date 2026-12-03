@@ -58,7 +58,7 @@ SOCKET_TOKEN_REFRESH_SECONDS = 3600  # Кэш токена; при ошибке 
 AZAN_DURATION_MINUTES = 6
 
 # +2 минуты к времени из расписания.
-START_DELAY_MINUTES = 2
+START_DELAY_MINUTES = 0
 
 # Названия молитв, которые используем.
 PRAYERS = [
